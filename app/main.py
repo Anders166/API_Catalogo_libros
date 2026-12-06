@@ -1,4 +1,3 @@
-#Incompleto -______-
 from fastapi import FastAPI, Depends, HTTPException
 from sqlalchemy.orm import Session
 from database import Base, engine, get_db
